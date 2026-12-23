@@ -66,7 +66,7 @@
   @keyframes blink{50%{opacity:0}}
 
   /* status strip */
-  .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:48px 0 0}
+  .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:48px 0 0}
   .strip div{background:var(--panel);padding:16px 18px}
   .strip small{display:block;font-family:var(--mono);font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:1px}
   .strip b{font-family:var(--mono);font-size:15px;font-weight:600}
@@ -147,7 +147,7 @@
 
   @media (max-width:860px){
     .hero,.contact{grid-template-columns:1fr}
-    .strip{grid-template-columns:repeat(2,1fr)}
+    .strip{grid-template-columns:1fr}
     .pipe{grid-template-columns:1fr;gap:18px}
     .stage{margin-right:0}
     .stage::after{right:auto;left:50%;top:auto;bottom:-19px;width:2px;height:18px;background:linear-gradient(var(--green),var(--cyan))}
@@ -179,7 +179,7 @@
   <div class="wrap">
     <div class="hero">
       <div>
-        <span class="tag"><span class="dot"></span>open to work · from January 2027</span>
+        <span class="tag"><span class="dot"></span>open to work</span>
         <h1>Yuriy<br>Naurzbay<span class="c">_</span></h1>
         <div class="role">DevOps &amp; Integration Engineer</div>
         <p class="lead">I connect systems and automate how they are built, deployed and watched. Day to day I work on <strong>cloud integrations on Azure</strong>, <strong>CI/CD pipelines</strong> and <strong>infrastructure as code</strong>; in my own time I automate <strong>Linux infrastructure</strong> with Ansible.</p>
@@ -200,7 +200,6 @@
       <div><small>location</small><b>Prague, CZ</b></div>
       <div><small>right to work</small><b class="g">yes · no sponsorship</b></div>
       <div><small>languages</small><b>EN · CZ B2 · RU · KZ</b></div>
-      <div><small>available</small><b class="g">January 2027</b></div>
     </div>
   </div>
 </header>
@@ -344,7 +343,7 @@
     <div class="sh"><span class="n">05.</span><h2>contact</h2><span class="rule"></span></div>
     <div class="contact">
       <div class="card reveal">
-        <p>Looking for a full-time junior <b style="color:var(--text)">DevOps, platform or integration</b> role in Prague from January 2027. Happy to talk.</p>
+        <p>Looking for a full-time junior <b style="color:var(--text)">DevOps, platform or integration</b> role in Prague. Happy to talk.</p>
         <div class="langs">
           <div class="lang"><span>English</span><em>Fluent (professional working proficiency)</em></div>
           <div class="lang"><span>Czech</span><em>B2 (certified exam)</em></div>
